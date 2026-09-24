@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2089e46fcf5d369983d7ba4d",
+  "owner": "qnajnq",
+  "repo": "page-ee64e8ba9867c97b259d982d",
+  "title": "星辰加速(starlinkboost)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ee64e8ba9867c97b259d982d",
+      "a": "星辰加速(starlinkboost)",
+      "b": "2027最新官网",
+      "entity": "星辰加速(starlinkboost)",
+      "brand": "星辰加速(starlinkboost)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "dd53ca817a8020ce5239dcb4e287052cbcfa8d7e3910b134bbfeb99e4907b804",
+      "content": {
+        "primary_entity": "星辰加速(starlinkboost)",
+        "keyword1": "星辰加速(starlinkboost)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "不同设备使用对应客户端，请按客户端文档导入订阅后配置使用。",
+          "AI_CLIENTS_TITLE": "客户端与设备选择",
+          "AI_CLOSING_TEXT": "按设备数量与月流量匹配套餐，再按客户端文档完成配置。",
+          "AI_CLOSING_TITLE": "选套餐，配订阅",
+          "AI_DESCRIPTION": "，主打多设备同时在线与流媒体解锁，按设备数量与月流量选择套餐更省心。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度了解星辰加速。",
+          "AI_FEATURES_TITLE": "套餐与订阅要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备在线，适合手机与平板轻度使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备在线，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备在线，可企业定制路由。",
+          "AI_FEATURE_TITLE_1": "入门够用",
+          "AI_FEATURE_TITLE_2": "多设备首选",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "从选择服务到客户端配置，按三步完成订阅接入。",
+          "AI_GUIDE_TITLE": "三步接入使用",
+          "AI_HERO_INTRO": "星辰加速(starlinkboost)提供基础版、旗舰版与团队版，覆盖 3 至 20 台设备同时在线，按设备数量与月流量选择更匹配。",
+          "AI_HERO_SUBTITLE": "多设备加速，按需选套餐。",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "年付更省，低至 ¥150/年",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线游戏优化",
+          "AI_PLANS_INTRO": "对比月流量、设备数量与专线权益，基础版、旗舰版、团队版年付更划算。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与月流量需求，在基础版、旗舰版、团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与同时在线数量是否满足使用。",
+          "AI_STEP_TEXT_3": "依照对应客户端的配置文档导入订阅，完成订阅配置后即可在设备上使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "星辰加速，多设备畅连",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "星辰加速的套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可以。基础版与旗舰版之间支持按剩余周期比例升级，补差价后可立即使用更高档位的流量与节点权益。团队版升级建议联系客服确认设备数变更。",
+          "AI_FAQ_QUESTION_2": "订阅地址如何导入客户端？",
+          "AI_FAQ_ANSWER_2": "在客户端中选择从订阅链接导入，粘贴获取到的订阅地址并保存，客户端会自动拉取节点列表。若导入失败，可尝试切换网络或重新复制完整地址。",
+          "AI_FAQ_QUESTION_3": "一档套餐最多几台设备同时在线？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台，旗舰版支持5台，团队版支持20台设备同时在线。超出并发设备数时，新设备可能无法连接，可关闭部分设备或升级套餐。",
+          "AI_FAQ_QUESTION_4": "月付和年付的价格差别大吗？",
+          "AI_FAQ_ANSWER_4": "年付整体更省。基础版月付¥15，年付¥150；旗舰版月付¥35，年付¥350；团队版月付¥85，年付¥850，相当于每年少付约两个月费用。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版适合小型工作室或多人协作场景，每月1000GB流量与20台设备在线，并支持企业定制路由和专属客户经理服务，便于统一管理多终端。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqu2h8zd1zgp55cs5u4ga.com",
+    "host": "xn--9kqu2h8zd1zgp55cs5u4ga.com"
+  },
+  "file_hashes": {
+    "index.html": "fc8c0f3aca32067826173d08b62996bebdfa095da48b4e0d173fffeeb141202f",
+    "sitemap.xml": "bccd60f74e509f7987e4a13714323d5d6a7152d6b7c825b59d90bd70419e63f3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4ffad83947e47954682d5925ee651409f9c4b8bc853d9c7f274bcfa0e5472d32",
+    "robots.txt": "c9a765f50ca1dc2d10cfff1b4c3dc29bba587d5e95df556421da5cc392a8230d",
+    "70ad64fce65c2e837007296bbce3c293.txt": "03ff7f4d86a682e8106f8e2fa4738bf2e67955ec2eff7fcac977eb5089bc185c"
+  },
+  "revision": "31b5c9a20be22bce0e167e12f809b26aa7555c23ce6f2a1c55bab98d7ea13bca"
+}
